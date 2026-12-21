@@ -3062,8 +3062,22 @@ nav a{
 .sv-backbar a{color:#0f1c30;font-weight:700;text-decoration:none;border-bottom:2px solid #c9a961}
 #sv-dtitle{color:#8a6410;font-weight:700}
 
-body.ld-page .sv-backbar{background:#fff;max-width:none;width:100%;margin:0;box-sizing:border-box}\nbody.ld-page #sv-dtitle,body.ld-page .sv-backbar span{color:#8a6a1f;font-weight:700}
-@media(max-width:900px){body.ld-page header nav{background:#fff!important;border-color:#e5e5e5!important}body.ld-page header nav a::after,body.ld-page header nav a::before{display:none!important}body.ld-page header nav a.active{color:#8a6a1f!important;border-bottom:0!important}}</style></head>
+body.ld-page .sv-backbar{background:#fff;max-width:none;width:100%;margin:0;box-sizing:border-box;padding-left:max(40px,calc((100% - 1180px)/2 + 40px));padding-right:max(40px,calc((100% - 1180px)/2 + 40px))}\nbody.ld-page #sv-dtitle,body.ld-page .sv-backbar span{color:#8a6a1f;font-weight:700}
+@media(max-width:900px){body.ld-page header nav{background:#fff!important;border-color:#e5e5e5!important}body.ld-page header nav a::after,body.ld-page header nav a::before{display:none!important}body.ld-page header nav a.active{color:#8a6a1f!important;border-bottom:0!important}}</style><style>/* v2: 사례 사진 자리 표시 + 모바일 조정 */
+.case-row .case-media.is-empty{min-height:280px;background:linear-gradient(135deg,#262626 0%,#1c1c1c 100%);border:1px solid #2f2f2f;position:relative}
+.case-row .case-media.is-empty::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;transform:translate(-50%,-50%);opacity:.45;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23c9a961' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6 18 26h8L14 44h14v12h8V44h14L38 26h8z'/></svg>") center/contain no-repeat}
+@media(max-width:900px){.case-row .case-media.is-empty{min-height:200px}}
+@media(max-width:600px){
+main .svc-page-hero h1{font-size:30px!important;white-space:nowrap;letter-spacing:-.5px}
+main .svc-page-hero .svc-sub{font-size:16px!important}
+main .svc-page-hero{background-position:50% 100%!important;background-size:auto 100%!important}
+main .quote-block2{padding-left:20px!important;padding-right:16px!important}
+main .quote-block2 p[lang="en"]{font-size:19px!important;line-height:1.5!important}
+main .quote-block2 p:not([lang]){font-size:14.5px!important}
+main .quote-block2 .who{font-size:12px!important;line-height:1.7}
+}
+</style>
+</head>
 <body class="ld-page" style="padding-top:0">
 <header class="ng-header">
         <div class="header-container">
@@ -3119,8 +3133,8 @@ body.ld-page .sv-backbar{background:#fff;max-width:none;width:100%;margin:0;box-
         <!-- C3. 성공 사례 + 참가자 반응 + FAQ + CTA -->
         <div class="svc-block">
             <h2 class="svc-h2 ld-noline" style="text-align:center;">현대자동차·LG그룹 임원이 선택한 이유</h2>
-            <div class="case-row"><div class="case-media"><img src="images/case_hyundai_01_group.png" alt="현대자동차그룹 임원 리더십 교육" loading="lazy" onerror="this.parentElement.style.background='#2a2a2a'; this.remove();"></div><div class="case-content"><span class="case-tag">업종: 제조 / 대상: 임원·Top Executives</span><h3>현대자동차그룹 임원 리더십 교육</h3><p>한국 최초로 생태학과 경영학을 접목한 성찰학습형 리더십 교육을 임원 대상으로 진행했습니다. 숲 트레킹을 통해 조직을 진화시키는 4가지 비밀(회복·공생·다양성·자율성)을 몸으로 체험하고, 강의실로 돌아와 '진화하는 조직으로 이끌기 위해 리더가 집중해야 할 것이 무엇인지'를 깊이 있게 토론하는 방식으로 진행되었습니다. 교육 이후 그룹 계열사로 전파되어 지속적으로 운영되었습니다.</p></div></div>
-            <div class="case-row reverse"><div class="case-media"><img src="images/case_lg_01.png" alt="LG그룹 임원 리더십 교육" loading="lazy" onerror="this.parentElement.style.background='#2a2a2a'; this.remove();"></div><div class="case-content"><span class="case-tag">업종: 대기업 그룹 / 대상: 임원·경영진</span><h3>LG그룹 임원 리더십 교육</h3><p>조직생태경영 관점을 적용한 임원 리더십 교육으로, 숲에서의 체험을 통해 참가자들은 조직이 살아있는 생태계처럼 작동한다는 사실을 직접 경험했습니다. 특히 '진화하는 조직의 4가지 비밀'을 발견하는 과정에서 참가자들의 몰입도가 극대화되었습니다. 주어진 책임과 눈앞의 성과 중심의 사고 방식을 거시적인 관점에서 살펴보고 리더의 역할을 재정의한 점이 높은 호응을 이끌어냈습니다.</p></div></div>
+            <div class="case-row"><div class="case-media"><img src="images/case_hyundai_01_group.png" alt="현대자동차그룹 임원 리더십 교육" loading="lazy" onerror="this.parentElement.classList.add('is-empty'); this.remove();"></div><div class="case-content"><span class="case-tag">업종: 제조 / 대상: 임원·Top Executives</span><h3>현대자동차그룹 임원 리더십 교육</h3><p>한국 최초로 생태학과 경영학을 접목한 성찰학습형 리더십 교육을 임원 대상으로 진행했습니다. 숲 트레킹을 통해 조직을 진화시키는 4가지 원리(회복·공생·다양성·자율성)을 몸으로 체험하고, 강의실로 돌아와 '진화하는 조직으로 이끌기 위해 리더가 집중해야 할 것이 무엇인지'를 깊이 있게 토론하는 방식으로 진행되었습니다. 교육 이후 그룹 계열사로 전파되어 지속적으로 운영되었습니다.</p></div></div>
+            <div class="case-row reverse"><div class="case-media"><img src="images/case_lg_01.png" alt="LG그룹 임원 리더십 교육" loading="lazy" onerror="this.parentElement.classList.add('is-empty'); this.remove();"></div><div class="case-content"><span class="case-tag">업종: 대기업 그룹 / 대상: 임원·경영진</span><h3>LG그룹 임원 리더십 교육</h3><p>조직생태경영 관점을 적용한 임원 리더십 교육으로, 숲에서의 체험을 통해 참가자들은 조직이 살아있는 생태계처럼 작동한다는 사실을 직접 경험했습니다. 특히 '진화하는 조직의 4가지 원리'을 발견하는 과정에서 참가자들의 몰입도가 극대화되었습니다. 주어진 책임과 눈앞의 성과 중심의 사고 방식을 거시적인 관점에서 살펴보고 리더의 역할을 재정의한 점이 높은 호응을 이끌어냈습니다.</p></div></div>
             <div class="ld-voices"><blockquote><p>"숲에서 성장과 번영에 필요한 지혜를 발견한다는 컨셉이 매우 신선했습니다."</p></blockquote><blockquote><p>"중요한 의사결정을 앞두고 의미있는 영감을 얻었습니다."</p></blockquote><blockquote><p>"코 앞의 일에만 집중하며 달려왔는데, 긴 안목으로 바라봐야 할 필요성을 느꼈습니다."</p></blockquote></div>
             <p class="ld-voices-who">— 리더십 교육 참가자 피드백</p>
             <div class="ld-mid ld-faq" style="margin-top:60px;">
